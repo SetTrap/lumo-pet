@@ -1,0 +1,8 @@
+# runtime state — never commit
+mood.txt
+position.txt
+mood_debug.log
+run_log.txt
+__pycache__/
+*.pyc
+frames/
